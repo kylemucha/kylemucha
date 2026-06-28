@@ -12,7 +12,6 @@ Currently leveling up my React and Full-Stack Developer skills and working on re
 
 ### ✎ Notable Projects
 - **Kelle Solutions** — Real estate SaaS platform (ASP.NET Core + Azure)
-- **My Travel Journal** — An interactive, static React web page utilizing props
 - **FitPathAI** — AI-powered fitness & nutrition recommender (Python + Streamlit)    
 
 ### ⌨ Currently Working On
