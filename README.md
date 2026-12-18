@@ -1,7 +1,7 @@
 
 # ⟡ hey, i'm kyle!
 
-Computer Science Graduate · IT Professional · Developer
+# Computer Science Graduate · IT Professional · Developer
 
 I'm a Computer Science graduate from Sacramento State and a Systems Support Specialist II at the Sacramento County District Attorney's Office.
 
