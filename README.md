@@ -21,8 +21,8 @@ I'm passionate about building clean, intuitive, and reliable software, with a gr
 
 | Project | Description | Technologies |
 | --- | --- | --- |
-| [Clime](https://github.com/kylemucha/Clime) | A minimal, responsive weather application with real-time weather data and forecasts. | React, JavaScript, REST APIs |
-| [Doom's Hangman](https://github.com/kylemucha/dooms-hangman) | A Marvel-inspired interactive word-guessing game. | React, JavaScript, Vite |
+| [Clime](https://clime-forecast.vercel.app/) | A minimal, responsive weather application with real-time weather data and forecasts. | React, JavaScript, REST APIs |
+| [Doom's Hangman](https://dooms-hangman.vercel.app/) | A Marvel-inspired interactive word-guessing game. | React, JavaScript, Vite |
 | [Jot](https://github.com/kylemucha/jot) | A minimal productivity application for managing notes and tasks. *In development.* | React, Figma |
 | Kelle Solutions | A full-stack real estate web application developed collaboratively as a senior capstone project. | C#, ASP.NET Core, SQL Server, Azure |
 | FitPathAI | An AI-powered fitness and nutrition recommendation application. | Python, Streamlit |
