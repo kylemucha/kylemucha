@@ -15,7 +15,7 @@ I'm passionate about building clean, intuitive, and reliable software, with a gr
 
 **Tools & Technologies**
 
-[![Tools](https://skillicons.dev/icons?i=git,github,vite,azure,vercel,figma,vscode)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode,vite,vercel,figma,azure)](https://skillicons.dev)
 
 ### ✎ Featured Projects
 
