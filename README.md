@@ -1,24 +1,39 @@
-# ☻ hello! i am kyle mucha! 
 
-I’m a Developer, IT Specialist, and recent Computer Science graduate who loves building clean, practical, and user-focused applications.  
+# ☻ hey, i'm kyle!
 
-Currently leveling up my React and Full-Stack Developer skills and working on real-world projects.
+Computer Science Graduate · IT Professional · Developer
 
-### ⚒ Tech I am Working With
-- **Frontend:** React, JavaScript, HTML/CSS  
-- **Backend:** C#, ASP.NET Core, SQL Server  
-- **DevOps / Tools:** Docker, Azure, GitHub Actions  
-- **Other:** Python, Streamlit
+I'm a Computer Science graduate from Sacramento State and a Systems Support Specialist II at the Sacramento County District Attorney's Office.
 
-### ✎ Notable Projects
-- **Kelle Solutions** — Real estate SaaS platform (ASP.NET Core + Azure)
-- **FitPathAI** — AI-powered fitness & nutrition recommender (Python + Streamlit)    
+I'm passionate about building clean, intuitive, and reliable software, with a growing focus on full-stack development and software engineering.
 
-### ⌨ Currently Working On
-- Building stronger full-stack projects with React
-- Improving data structures & algorithms with Leetcode
-- Learning more about Web Development and good practices
+### ⚒ Tech Stack
 
-### ✉︎ Let’s Connect!
-- **E-Mail:** kylemuchaswe@gmail.com
-- **LinkedIn:** https://linkedin.com/in/kylemuchaa
+**Languages & Frameworks**
+
+[![Languages](https://skillicons.dev/icons?i=js,react,html,css,cs,dotnet,python,java)](https://skillicons.dev)
+
+**Tools & Technologies**
+
+[![Tools](https://skillicons.dev/icons?i=git,github,vite,azure,vercel,figma,vscode)](https://skillicons.dev)
+
+### ✎ Featured Projects
+
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [Clime](https://github.com/kylemucha/Clime) | A minimal, responsive weather application with real-time weather data and forecasts. | React, JavaScript, REST APIs |
+| Doom's Hangman | A Marvel-inspired interactive word-guessing game. | React, JavaScript, Vite |
+| [Jot](https://github.com/kylemucha/jot) | A minimal productivity application for managing notes and tasks. *In development.* | React, Figma |
+| Kelle Solutions | A full-stack real estate web application developed collaboratively as a senior capstone project. | C#, ASP.NET Core, SQL Server, Azure |
+| FitPathAI | An AI-powered fitness and nutrition recommendation application. | Python, Streamlit |
+
+### ⌨ Currently
+
+- Building Jot, a productivity and note-taking application.
+- Deepening my understanding of React and modern web development.
+- Strengthening my data structures and algorithms fundamentals.
+- Working toward a career in software engineering.
+
+### ✉︎ Let's Connect
+
+[LinkedIn](https://linkedin.com/in/kylemuchaa) · [Email](mailto:kylemuchaswe@gmail.com)
