@@ -1,5 +1,5 @@
 
-# ☻ hey, i'm kyle!
+# ⟡ hey, i'm kyle!
 
 Computer Science Graduate · IT Professional · Developer
 
@@ -7,7 +7,7 @@ I'm a Computer Science graduate from Sacramento State and a Systems Support Spec
 
 I'm passionate about building clean, intuitive, and reliable software, with a growing focus on full-stack development and software engineering.
 
-### ⚒ Tech Stack
+### ⌘ Tech Stack
 
 **Languages & Frameworks**
 
@@ -17,7 +17,7 @@ I'm passionate about building clean, intuitive, and reliable software, with a gr
 
 [![Tools](https://skillicons.dev/icons?i=git,github,vscode,vite,vercel,figma,azure)](https://skillicons.dev)
 
-### ✎ Featured Projects
+### ◈ Featured Projects
 
 | Project | Description | Technologies |
 | --- | --- | --- |
@@ -27,13 +27,13 @@ I'm passionate about building clean, intuitive, and reliable software, with a gr
 | Kelle Solutions | A full-stack real estate web application developed collaboratively as a senior capstone project. | C#, ASP.NET Core, SQL Server, Azure |
 | FitPathAI | An AI-powered fitness and nutrition recommendation application. | Python, Streamlit |
 
-### ⌨ Currently
+### ↳ Currently
 
 - Building Jot, a productivity and note-taking application.
 - Deepening my understanding of React and modern web development.
 - Strengthening my data structures and algorithms fundamentals.
 - Working toward a career in software engineering.
 
-### ✉︎ Let's Connect
+### ↗ Let's Connect
 
 [LinkedIn](https://linkedin.com/in/kylemuchaa) · [Email](mailto:kylemuchaswe@gmail.com)
