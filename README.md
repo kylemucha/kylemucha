@@ -11,7 +11,7 @@ I'm passionate about building clean, intuitive, and reliable software, with a gr
 
 **Languages & Frameworks**
 
-[![Languages](https://skillicons.dev/icons?i=react,js,html,css,cs,python,java)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=react,js,html,css,python,java)](https://skillicons.dev)
 
 **Tools & Technologies**
 
